@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rubén Gómez - Software Engineer Resume</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #1e3a8a;
+            --primary-light: #3b82f6;
+            --text-main: #1f2937;
+            --text-muted: #4b5563;
+            --bg-light: #f8fafc;
+            --card-bg: #ffffff;
+            --border-color: #e2e8f0;
+            --accent: #0284c7;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-light);
+            color: var(--text-main);
+            line-height: 1.6;
+            padding: 40px 20px;
+        }
+
+        .resume-container {
+            max-width: 850px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+            border: 1px solid var(--border-color);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #1e3a8a 0%, #1e40af 100%);
+            color: white;
+            padding: 40px;
+        }
+
+        .header h1 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin-bottom: 6px;
+            letter-spacing: -0.5px;
+        }
+
+        .header .subtitle {
+            font-size: 1.15rem;
+            color: #93c5fd;
+            font-weight: 500;
+            margin-bottom: 20px;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px 25px;
+            font-size: 0.95rem;
+            color: #e0f2fe;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .main-content {
+            padding: 40px;
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 35px;
+        }
+
+        @media (max-width: 768px) {
+            .main-content {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .section-title {
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--primary-color);
+            border-bottom: 2px solid #dbeafe;
+            padding-bottom: 6px;
+            margin-bottom: 18px;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .profile-text {
+            color: var(--text-muted);
+            text-align: justify;
+            font-size: 0.98rem;
+            margin-bottom: 25px;
+        }
+
+        .timeline-item {
+            position: relative;
+            padding-left: 20px;
+            border-left: 2px solid #cbd5e1;
+            margin-bottom: 22px;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -6px;
+            top: 4px;
+            width: 10px;
+            height: 10px;
+            background-color: var(--primary-light);
+            border-radius: 50%;
+        }
+
+        .timeline-item .period {
+            font-size: 0.85rem;
+            color: var(--accent);
+            font-weight: 600;
+        }
+
+        .timeline-item .job-title {
+            font-size: 1.05rem;
+            font-weight: 600;
+            color: var(--text-main);
+        }
+
+        .timeline-item .institution {
+            font-size: 0.92rem;
+            color: var(--text-muted);
+            margin-bottom: 6px;
+        }
+
+        .timeline-item ul {
+            padding-left: 18px;
+            color: var(--text-muted);
+            font-size: 0.92rem;
+        }
+
+        .skills-list {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-bottom: 25px;
+        }
+
+        .skill-tag {
+            background-color: #eff6ff;
+            color: #1d4ed8;
+            padding: 8px 12px;
+            border-radius: 6px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            border: 1px solid #bfdbfe;
+        }
+
+        .reference-card {
+            background-color: #f8fafc;
+            border: 1px solid var(--border-color);
+            padding: 14px;
+            border-radius: 8px;
+            font-size: 0.9rem;
+        }
+
+        .reference-card strong {
+            display: block;
+            color: var(--text-main);
+            font-size: 0.95rem;
+        }
+
+        .reference-card span {
+            color: var(--text-muted);
+        }
+
+        .footer {
+            background-color: #f1f5f9;
+            padding: 16px;
+            text-align: center;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            border-top: 1px solid var(--border-color);
+        }
+    </style>
+</head>
+<body>
+
+<div class="resume-container">
+    <header class="header">
+        <h1>Rubén Gómez</h1>
+        <div class="subtitle">Software Engineer / IT Consultant</div>
+        <div class="contact-info">
+            <div class="contact-item">
+                📍 <span>Dorado Avenue, Bogotá, Colombia</span>
+            </div>
+            <div class="contact-item">
+                📞 <span>(+57) 300 000 0000</span>
+            </div>
+            <div class="contact-item">
+                ✉️ <span>rubeng@outlook.com</span>
+            </div>
+        </div>
+    </header>
+
+    <div class="main-content">
+        <!-- Left Column: Profile and Experience -->
+        <div class="col-left">
+            <section>
+                <h2 class="section-title">Professional Profile</h2>
+                <p class="profile-text">
+                    Positive and confident System Engineer graduate, capable of working effectively both as a team member and independently. Proven ability to adopt a practical, problem-solving approach using self-initiative. Reliable, proactive, and equipped with strong communication skills to quickly adapt to dynamic IT environments. Demonstrated solid track record in designing responsive websites, database architecture, and providing hands-on hardware/software technical support. Eager to take on challenging engineering responsibilities at IT Design Systems to deliver value and elevate technological performance.
+                </p>
+            </section>
+
+            <section>
+                <h2 class="section-title">Work Experience</h2>
+                <div class="timeline-item">
+                    <span class="period">2014 – 2015</span>
+                    <h3 class="job-title">Project Manager Assistant</h3>
+                    <div class="institution">San Mateo College</div>
+                    <ul>
+                        <li>Provided comprehensive technical support for institutional IT software and hardware infrastructure.</li>
+                        <li>Assisted in scheduling, monitoring, and organizing critical institutional IT engineering projects.</li>
+                        <li>Investigated, diagnosed, and resolved recurring system and network incidents.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section>
+                <h2 class="section-title">Education</h2>
+                <div class="timeline-item">
+                    <span class="period">2011 – 2015</span>
+                    <h3 class="job-title">B.S. in System Engineering</h3>
+                    <div class="institution">San Mateo College</div>
+                </div>
+                <div class="timeline-item">
+                    <span class="period">2005 – 2010</span>
+                    <h3 class="job-title">High School Diploma</h3>
+                    <div class="institution">MG High School</div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Right Column: Skills, Languages & References -->
+        <div class="col-right">
+            <section>
+                <h2 class="section-title">Key Competencies</h2>
+                <div class="skills-list">
+                    <div class="skill-tag">💻 Computer Literate & IT Systems</div>
+                    <div class="skill-tag">🌐 Web Development & Design</div>
+                    <div class="skill-tag">🗄️ Database Administration</div>
+                    <div class="skill-tag">🔧 Hardware & Software Troubleshooting</div>
+                    <div class="skill-tag">📊 IT Project Management Support</div>
+                </div>
+            </section>
+
+            <section>
+                <h2 class="section-title">Languages</h2>
+                <div class="skills-list">
+                    <div class="skill-tag">🇪🇸 Spanish (Native)</div>
+                    <div class="skill-tag">🇬🇧 English (B1 - Intermediate)</div>
+                </div>
+            </section>
+
+            <section>
+                <h2 class="section-title">Professional References</h2>
+                <div class="reference-card">
+                    <strong>José Vélez</strong>
+                    <span>IT Project Manager</span><br>
+                    <span>San Mateo College</span><br>
+                    <span>Contact: Available upon request</span>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <footer class="footer">
+        Online Resume | Prepared for IT Design Systems Vacancy | English Course Portfolio
+    </footer>
+</div>
+
+</body>
+</html>
